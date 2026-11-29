@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2026-11-29 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/" target="_blank" rel="noopener">How to Test LLM State Tracking With a StateBench-Style Deployment Log</a><div class="item-meta">Towards Data Science</div><p class="item-summary">Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the…</p></div><div class="item"><a class="item-title" href="https://flowingdata.com/2026/11/26/happy-thanksgiving-2026/" target="_blank" rel="noopener">Happy Thanksgiving</a><div class="item-meta">FlowingData</div><p class="item-summary">It’s Thanksgiving here in the United States, so I’m off for the rest…</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks" target="_blank" rel="noopener">Audible removes download option for purchased audiobooks</a><div class="item-meta">Hacker News · ▲ 1,258 pts · 💬 473 · <a href="https://news.ycombinator.com/item?id=50676723" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.</p></div><div class="item"><a class="item-title" href="https://github.com/p-e-w/heretic/issues/601" target="_blank" rel="noopener">Farewell</a><div class="item-meta">Hacker News · ▲ 1,096 pts · 💬 425 · <a href="https://news.ycombinator.com/item?id=50676672" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so…</p></div><div class="item"><a class="item-title" href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Does Task Framing Change How Claude Code Works? A Preliminary Study</a><div class="item-meta">Hacker News · ▲ 953 pts · 💬 371 · <a href="https://news.ycombinator.com/item?id=50676390" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" target="_blank" rel="noopener">Silently degrading the model&#x27;s capabilities is sabotage</a><div class="item-meta">Hacker News · ▲ 763 pts · 💬 309 · <a href="https://news.ycombinator.com/item?id=50678901" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up…</p></div><div class="item"><a class="item-title" href="https://cs.stanford.edu/~knuth/moratorium.html" target="_blank" rel="noopener">Moratorium</a><div class="item-meta">Hacker News · ▲ 472 pts · 💬 13 · <a href="https://news.ycombinator.com/item?id=50680168" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://tinysfo.com/" target="_blank" rel="noopener">Show HN: I made a tiny live replica of SFO</a><div class="item-meta">Hacker News · ▲ 391 pts · 💬 119 · <a href="https://news.ycombinator.com/item?id=50681616" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Hey all! For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain…</p></div><div class="item"><a class="item-title" href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing" target="_blank" rel="noopener">Gmail &quot;Send as&quot; ends January 2027</a><div class="item-meta">Hacker News · ▲ 359 pts · 💬 206 · <a href="https://news.ycombinator.com/item?id=50681509" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Gmail drops “Send as” for addresses it doesn&#x27;t host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your…</p></div><div class="item"><a class="item-title" href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</a><div class="item-meta">Hacker News · ▲ 298 pts · 💬 92 · <a href="https://news.ycombinator.com/item?id=50676752" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows…</p></div><div class="item"><a class="item-title" href="https://www.filfre.net/2026/11/diablo-ii/" target="_blank" rel="noopener">Diablo II</a><div class="item-meta">Hacker News · ▲ 280 pts · 💬 107 · <a href="https://news.ycombinator.com/item?id=50676199" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://github.com/pocketbase/pocketbase/issues/7872" target="_blank" rel="noopener">PocketBase has moved off GitHub</a><div class="item-meta">Hacker News · ▲ 266 pts · 💬 112 · <a href="https://news.ycombinator.com/item?id=50682659" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Hello! The repository has moved to New development happens only at there will be no GitHub mirror (or at least n...</p></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/" target="_blank" rel="noopener">Iran reportedly used Starlink in military operations against U.S.</a><div class="item-meta">TechCrunch</div><p class="item-summary">Sounds like SpaceX CEO Elon Musk was not happy when he found out.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" target="_blank" rel="noopener">Anthropic denies that Claude is ‘trained to sabotage work’</a><div class="item-meta">TechCrunch</div><p class="item-summary">Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" target="_blank" rel="noopener">OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</a><div class="item-meta">TechCrunch</div><p class="item-summary">After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-2300.html">2026-11-25 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-1500.html">2026-11-25 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-0800.html">2026-11-25 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-2300.html">2026-11-24 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-1500.html">2026-11-24 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-0800.html">2026-11-24 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-2300.html">2026-11-23 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-1500.html">2026-11-23 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-0800.html">2026-11-23 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-2300.html">2026-11-22 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-1500.html">2026-11-22 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-0800.html">2026-11-22 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-2300.html">2026-11-21 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-1500.html">2026-11-21 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-0800.html">2026-11-21 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-20-2300.html">2026-11-20 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-20-1500.html">2026-11-20 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-20-0800.html">2026-11-20 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-19-2300.html">2026-11-19 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-19-1500.html">2026-11-19 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-19-0800.html">2026-11-19 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-18-2300.html">2026-11-18 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-18-1500.html">2026-11-18 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-18-0800.html">2026-11-18 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-17-2300.html">2026-11-17 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-17-1500.html">2026-11-17 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-17-0800.html">2026-11-17 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-16-2300.html">2026-11-16 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-16-1500.html">2026-11-16 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-16-0800.html">2026-11-16 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-15-2300.html">2026-11-15 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-15-1500.html">2026-11-15 · Afternoon Update (15:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>
