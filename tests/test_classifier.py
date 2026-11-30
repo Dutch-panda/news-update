@@ -11,6 +11,7 @@ from src.models import NewsItem
 def test_category_display_order_limits_and_lookbacks() -> None:
     config = load_config()
     assert [c.key for c in config.categories] == [
+        "daily_reads",
         "ds_edu",
         "hackernews_top",
         "techcrunch_top",
@@ -22,8 +23,9 @@ def test_category_display_order_limits_and_lookbacks() -> None:
         "economics",
         "trending_politics",
     ]
-    assert [cat.max_items for cat in config.categories] == [3, 10, 3, 15, 15, 15, 15, 15, 10, 10]
+    assert [cat.max_items for cat in config.categories] == [2, 3, 10, 3, 15, 15, 15, 15, 15, 10, 10]
     assert [cat.on_demand_only for cat in config.categories] == [
+        False,
         False,
         False,
         False,
@@ -35,6 +37,7 @@ def test_category_display_order_limits_and_lookbacks() -> None:
         True,
         True,
     ]
+    assert config.digest.dedup_retention_days == 365
     assert config.scheduled_lookback_hours == 24
     assert config.on_demand_lookback_hours == 24
     assert config.github.search_enabled is True
@@ -110,12 +113,41 @@ def test_morning_brief_selection_and_cross_section_dedup() -> None:
             )
         )
 
-    active_keys = {"ds_edu", "hackernews_top", "techcrunch_top"}
+    # 3 items from Eugene Yan + 2 from Chip Huyen -> daily_reads picks 2 from distinct authors
+    for i in range(3):
+        items.append(
+            NewsItem(
+                id=f"rss:yan:{i}",
+                title=f"Deep Read on ML Systems {i}",
+                url=f"https://eugeneyan.com/writing/post-{i}",
+                source_name="Eugene Yan",
+                source_type="rss",
+                published_at=now - timedelta(days=i),
+                default_category="daily_reads",
+            )
+        )
+    for i in range(2):
+        items.append(
+            NewsItem(
+                id=f"rss:chip:{i}",
+                title=f"AI Engineering Guide {i}",
+                url=f"https://huyenchip.com/post-{i}",
+                source_name="Chip Huyen",
+                source_type="rss",
+                published_at=now - timedelta(days=i + 1),
+                default_category="daily_reads",
+            )
+        )
+
+    active_keys = {"daily_reads", "ds_edu", "hackernews_top", "techcrunch_top"}
     selected = classifier.classify_and_select(
         items, config=config, now=now, active_keys=active_keys
     )
 
     assert set(selected.keys()) == active_keys
+    assert len(selected["daily_reads"]) == 2
+    assert len({x.source_name for x in selected["daily_reads"]}) == 2
+    assert {x.source_name for x in selected["daily_reads"]} == {"Eugene Yan", "Chip Huyen"}
     assert len(selected["ds_edu"]) == 3
     assert all(x.source_name in set(edu_sources) for x in selected["ds_edu"])
     assert len(selected["hackernews_top"]) == 10
@@ -151,10 +183,12 @@ def test_data_science_economics_and_topic_aliases() -> None:
     assert classifier.score_item(econ_item).assigned_category == "economics"
 
     assert resolve_topic_keys("scheduled", config) == [
+        "daily_reads",
         "ds_edu",
         "hackernews_top",
         "techcrunch_top",
     ]
+    assert resolve_topic_keys("reads", config) == ["daily_reads"]
     assert resolve_topic_keys("hn tc guides", config) == [
         "ds_edu",
         "hackernews_top",

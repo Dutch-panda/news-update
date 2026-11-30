@@ -215,9 +215,12 @@ class NewsClassifier:
 
         candidates.sort(key=lambda pair: pair[0], reverse=True)
 
-        # Cap at 2 per source when aggregating across multiple blogs (e.g., ds_edu),
-        # but allow all items from a single pinned source (e.g., Top 10 HN or Top 3 TechCrunch).
-        per_source_cap = 2 if len(cat.source_names) > 2 else per_cat_limit
+        # When aggregating across >2 pinned sources, ensure author diversity:
+        # 1 per source when max_items <= 2 (e.g. Daily Deep Reads), 2 per source otherwise.
+        if len(cat.source_names) > 2:
+            per_source_cap = 1 if per_cat_limit <= 2 else 2
+        else:
+            per_source_cap = per_cat_limit
         chosen: list[NewsItem] = []
         source_counts: dict[str, int] = defaultdict(int)
 

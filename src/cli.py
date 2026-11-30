@@ -36,6 +36,11 @@ logger = logging.getLogger("news_update")
 
 
 TOPIC_ALIASES: dict[str, str] = {
+    "reads": "daily_reads",
+    "daily_reads": "daily_reads",
+    "deep_reads": "daily_reads",
+    "edu": "daily_reads",
+    "articles": "daily_reads",
     "ds_edu": "ds_edu",
     "guides": "ds_edu",
     "learn": "ds_edu",

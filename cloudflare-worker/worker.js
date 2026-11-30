@@ -12,6 +12,8 @@
  */
 
 const TOPIC_SHORTCUTS = {
+  "/reads": "daily_reads",
+  "/edu": "daily_reads",
   "/guides": "ds_edu",
   "/stats": "ds_edu",
   "/hn": "hackernews_top",
@@ -37,7 +39,8 @@ const HELP_TEXT = [
   "<b>📡 News &amp; Trends On-Demand Bot</b>",
   "",
   "<b>Daily Morning Brief Sections:</b>",
-  "• /brief — Morning Brief (DS Guides + Top 10 HN + Top 3 TechCrunch)",
+  "• /brief — Morning Brief (2 Deep Reads + 3 DS Guides + Top 10 HN + Top 3 TC)",
+  "• /reads — 🎓 Daily Deep Reads (2 educational articles)",
   "• /guides — 📊 Data Science, Statistics &amp; Analytics (max 3)",
   "• /hn — 🔥 Top 10 Hacker News",
   "• /tc — ⚡ Top 3 TechCrunch",
