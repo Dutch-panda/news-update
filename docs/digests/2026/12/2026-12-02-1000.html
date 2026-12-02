@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2026-12-02 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="daily_reads">🎓 Daily Deep Reads (2 Educational Articles)</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="daily_reads"><h2>🎓 Daily Deep Reads (2 Educational Articles)</h2><div class="item"><a class="item-title" href="https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search" target="_blank" rel="noopener">How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training</a><div class="item-meta">ByteByteGo</div><p class="item-summary">In this article, we’ll try to understand the design behind this approach.</p></div><div class="item"><a class="item-title" href="https://realpython.com/ai-benchmark-step-5/" target="_blank" rel="noopener">Step 5 Draws a Python Reading a Book</a><div class="item-meta">Real Python</div><p class="item-summary">Explore Step 5&#x27;s Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.</p></div></section><section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://duckdb.org/2026/12/01/duckdb-scales.html" target="_blank" rel="noopener">DuckDB Scales and DuckDB in Amazon Athena</a><div class="item-meta">DuckDB Blog</div><p class="item-summary">DuckDB is now available as a managed service in Amazon Athena, and DuckDB Scales lets DuckDB scale out horizontally for workloads beyond 100 TB.</p></div><div class="item"><a class="item-title" href="https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/" target="_blank" rel="noopener">A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop</a><div class="item-meta">Towards Data Science</div><p class="item-summary">A step-by-step Python case study on synthetic Cookie Cats data, from an SRM check and outlier removal to bootstrap intervals and power analysis. The post A/B…</p></div><div class="item"><a class="item-title" href="https://duckdb.org/2026/12/01/atlan-metadata-platform-duckdb.html" target="_blank" rel="noopener">How Atlan Moved Its Data Platform from Spark and StarRocks to DuckDB on S3</a><div class="item-meta">DuckDB Blog</div><p class="item-summary">Atlan, the context layer for AI, processes metadata for some of the world&#x27;s largest companies, on busy days billions of rows. It moved that work off Spark…</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html" target="_blank" rel="noopener">Warren Buffett has died</a><div class="item-meta">Hacker News · ▲ 1,499 pts · 💬 571 · <a href="https://news.ycombinator.com/item?id=50722317" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">An affable tycoon and philanthropist, Warren Buffett became one of the world&#x27;s richest and most respected investors.</p></div><div class="item"><a class="item-title" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Amazon Ergo: A fast, cost-effective open-weights model</a><div class="item-meta">Hacker News · ▲ 1,242 pts · 💬 503 · <a href="https://news.ycombinator.com/item?id=50718402" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.</p></div><div class="item"><a class="item-title" href="https://adventofcode.com/2026" target="_blank" rel="noopener">Advent of Code 2026</a><div class="item-meta">Hacker News · ▲ 749 pts · 💬 5 · <a href="https://news.ycombinator.com/item?id=50714945" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/" target="_blank" rel="noopener">Michael Caine has died</a><div class="item-meta">Hacker News · ▲ 643 pts · 💬 168 · <a href="https://news.ycombinator.com/item?id=50717648" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Sir Michael Caine who made 160 films in a career spanning six decades and won two Oscars for supporting roles in Hannah and Her Sisters and The Cider House…</p></div><div class="item"><a class="item-title" href="https://www.argmin.net/p/cryptopocalypse" target="_blank" rel="noopener">Cryptopocalypse</a><div class="item-meta">Hacker News · ▲ 549 pts · 💬 298 · <a href="https://news.ycombinator.com/item?id=50716305" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">The irresponsible rumor mongering about AI companies cracking encryption.</p></div><div class="item"><a class="item-title" href="https://www.hetzner.com/ai/inference-api/" target="_blank" rel="noopener">Hetzner Inference API</a><div class="item-meta">Hacker News · ▲ 537 pts · 💬 178 · <a href="https://news.ycombinator.com/item?id=50712416" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.</p></div><div class="item"><a class="item-title" href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">Ty 1.0: Fast Python type checker and language server</a><div class="item-meta">Hacker News · ▲ 526 pts · 💬 124 · <a href="https://news.ycombinator.com/item?id=50717444" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">ty, Astral&#x27;s Python type checker and language server, is now stable and ready for production use.</p></div><div class="item"><a class="item-title" href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank" rel="noopener">Bob&#x27;s Company</a><div class="item-meta">Hacker News · ▲ 491 pts · 💬 284 · <a href="https://news.ycombinator.com/item?id=50712373" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">AI put an owner back into the driver’s seat.</p></div><div class="item"><a class="item-title" href="https://adam.ci/train/goals-do-not-work/" target="_blank" rel="noopener">Goals don&#x27;t work. Rely on your values</a><div class="item-meta">Hacker News · ▲ 462 pts · 💬 171 · <a href="https://news.ycombinator.com/item?id=50713342" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Adam Arutyunov’s blog on personal productivity</p></div><div class="item"><a class="item-title" href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" target="_blank" rel="noopener">Anthropic suspended us in the busiest week of the year</a><div class="item-meta">Hacker News · ▲ 459 pts · 💬 340 · <a href="https://news.ycombinator.com/item?id=50716345" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">We were flagged for distillation, answered within hours, offered our logs and a call, and heard nothing back. A week later, in the busiest week of our year…</p></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/" target="_blank" rel="noopener">The unfolding Jensen Huang scandal: a timeline</a><div class="item-meta">TechCrunch</div><p class="item-summary">Our updated timeline of what&#x27;s occurred since Nvidia co-founder and CEO Jensen Huang&#x27;s resignation and reinstatement.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener">You can now use Claude by talking to your Apple Watch</a><div class="item-meta">TechCrunch</div><p class="item-summary">A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/" target="_blank" rel="noopener">Tariffs and taxes push battery prices up, but maybe not for long</a><div class="item-meta">TechCrunch</div><p class="item-summary">Lithium-ion battery prices rose 5% this year, but they&#x27;re still down 92% since 2010, a trend that has reshaped energy markets worldwide.</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2026/12/2026-12-02-1000.html">2026-12-02 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-01-1000.html">2026-12-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-30-1000.html">2026-11-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-2300.html">2026-11-25 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-1500.html">2026-11-25 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-0800.html">2026-11-25 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-2300.html">2026-11-24 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-1500.html">2026-11-24 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-0800.html">2026-11-24 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-2300.html">2026-11-23 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-1500.html">2026-11-23 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-0800.html">2026-11-23 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-2300.html">2026-11-22 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-1500.html">2026-11-22 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-0800.html">2026-11-22 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-2300.html">2026-11-21 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-1500.html">2026-11-21 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-0800.html">2026-11-21 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-20-2300.html">2026-11-20 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-20-1500.html">2026-11-20 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-20-0800.html">2026-11-20 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-19-2300.html">2026-11-19 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-19-1500.html">2026-11-19 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-19-0800.html">2026-11-19 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-18-2300.html">2026-11-18 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-18-1500.html">2026-11-18 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-18-0800.html">2026-11-18 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-17-2300.html">2026-11-17 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-17-1500.html">2026-11-17 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-17-0800.html">2026-11-17 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-16-2300.html">2026-11-16 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-16-1500.html">2026-11-16 · Afternoon Update (15:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>
