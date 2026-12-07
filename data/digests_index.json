@@ -1,6 +1,414 @@
 {
   "digests": [
     {
+      "edition_id": "2026-12-07-1000",
+      "edition_key": "morning",
+      "edition_label": "Daily Morning Brief",
+      "generated_at": "2026-12-07T10:00:37.059136+04:00",
+      "markdown_path": "digests/2026/12/2026-12-07-1000.md",
+      "html_path": "digests/2026/12/2026-12-07-1000.html",
+      "total_fetched": 360,
+      "total_after_dedup": 324,
+      "total_selected": 18,
+      "categories": [
+        {
+          "key": "daily_reads",
+          "title": "🎓 Daily Deep Reads (2 Educational Articles)",
+          "items": [
+            {
+              "id": "rss:Real Python:https://realpython.com/python-data-structures/",
+              "title": "Common Python Data Structures (Guide)",
+              "url": "https://realpython.com/python-data-structures/",
+              "source_name": "Real Python",
+              "source_type": "rss",
+              "summary": "Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.",
+              "published_at": "2026-12-06T14:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 4.6,
+              "final_score": 5.1,
+              "matched_keywords": [
+                "library",
+                "python"
+              ]
+            },
+            {
+              "id": "rss:Farnam Street:https://fs.blog/?post_type=podcast&p=82461",
+              "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
+              "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+              "source_name": "Farnam Street",
+              "source_type": "rss",
+              "summary": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table. Ron came from…",
+              "published_at": "2026-12-03T10:55:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 4.0,
+              "final_score": 4.5,
+              "matched_keywords": [
+                "apple"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ds_edu",
+          "title": "📊 Data Science, Statistics & Analytics (Guides & Case Studies)",
+          "items": [
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+              "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+              "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable. The post A…",
+              "published_at": "2026-12-06T13:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 3.0,
+              "popularity_score": 4.6,
+              "final_score": 7.6,
+              "matched_keywords": [
+                "guide"
+              ]
+            },
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+              "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+              "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput…",
+              "published_at": "2026-12-06T15:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "llm",
+                "inference"
+              ]
+            },
+            {
+              "id": "rss:FlowingData:https://flowingdata.com/?p=83601",
+              "title": "Millionaire households are all around",
+              "url": "https://flowingdata.com/projects/2026/millionaire-household/millionaires-nominal.min.html",
+              "source_name": "FlowingData",
+              "source_type": "rss",
+              "summary": "Data from the most recent Survey of Consumer Finances suggests that millionaire households are more common than ever. Tags: finance , millionaire",
+              "published_at": "2026-12-04T07:06:02+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 0.5,
+              "popularity_score": 4.0,
+              "final_score": 4.5,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "hackernews_top",
+          "title": "🔥 Top 10 Hacker News",
+          "items": [
+            {
+              "id": "hn:50783703",
+              "title": "LLM UI smells and how to avoid them",
+              "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
+              "published_at": "2026-12-06T13:36:11+00:00",
+              "raw_score": 876,
+              "secondary_metric": 297,
+              "comments_url": "https://news.ycombinator.com/item?id=50783703",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": [
+                "llm"
+              ]
+            },
+            {
+              "id": "hn:50784883",
+              "title": "Making open-source models reliable research assistants for mathematicians",
+              "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-06T16:04:41+00:00",
+              "raw_score": 838,
+              "secondary_metric": 305,
+              "comments_url": "https://news.ycombinator.com/item?id=50784883",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "open-source"
+              ]
+            },
+            {
+              "id": "hn:50787332",
+              "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+              "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
+              "published_at": "2026-12-06T20:21:36+00:00",
+              "raw_score": 573,
+              "secondary_metric": 333,
+              "comments_url": "https://news.ycombinator.com/item?id=50787332",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "nvidia"
+              ]
+            },
+            {
+              "id": "hn:50783316",
+              "title": "Local models are good enough now",
+              "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "I’ve been working with local models since they came out, and finally, they’re surprisingly good now. I have a 2022 M2 Mac with 64 GB RAM and 1TB storage and…",
+              "published_at": "2026-12-06T12:32:50+00:00",
+              "raw_score": 558,
+              "secondary_metric": 441,
+              "comments_url": "https://news.ycombinator.com/item?id=50783316",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.559,
+              "final_score": 10.059,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50785014",
+              "title": "Cracking the cryptogram in a Zürich law firm's window",
+              "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "A Zürich law firm's office windows display some cryptic symbols. What do they mean?",
+              "published_at": "2026-12-06T16:20:37+00:00",
+              "raw_score": 473,
+              "secondary_metric": 77,
+              "comments_url": "https://news.ycombinator.com/item?id=50785014",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.72,
+              "final_score": 10.22,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50784182",
+              "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+              "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "🚨 OpenAI's CFO reveals the \"$3B ad run rate\" they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
+              "published_at": "2026-12-06T14:46:23+00:00",
+              "raw_score": 343,
+              "secondary_metric": 195,
+              "comments_url": "https://news.ycombinator.com/item?id=50784182",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.625,
+              "final_score": 10.125,
+              "matched_keywords": [
+                "openai"
+              ]
+            },
+            {
+              "id": "hn:50781892",
+              "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+              "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Intel has officially documented a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, and Meteor Lake…",
+              "published_at": "2026-12-06T07:53:47+00:00",
+              "raw_score": 314,
+              "secondary_metric": 149,
+              "comments_url": "https://news.ycombinator.com/item?id=50781892",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 8.928,
+              "final_score": 9.428,
+              "matched_keywords": [
+                "intel"
+              ]
+            },
+            {
+              "id": "hn:50784058",
+              "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+              "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "About three quarters of the estate's bitcoin was paid out within a year of the first repayments. The rest has barely moved since.",
+              "published_at": "2026-12-06T14:28:54+00:00",
+              "raw_score": 291,
+              "secondary_metric": 191,
+              "comments_url": "https://news.ycombinator.com/item?id=50784058",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.444,
+              "final_score": 9.944,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50788769",
+              "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+              "url": "https://twitter.com/game00dev/status/2129709935953076495",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product…",
+              "published_at": "2026-12-06T22:53:09+00:00",
+              "raw_score": 277,
+              "secondary_metric": 76,
+              "comments_url": "https://news.ycombinator.com/item?id=50788769",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.128,
+              "final_score": 9.628,
+              "matched_keywords": [
+                "claude",
+                "anthropic"
+              ]
+            },
+            {
+              "id": "hn:50790089",
+              "title": "Anonymous Lean proof of resolution of singularities",
+              "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-07T01:58:58+00:00",
+              "raw_score": 251,
+              "secondary_metric": 117,
+              "comments_url": "https://news.ycombinator.com/item?id=50790089",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.991,
+              "final_score": 10.491,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "techcrunch_top",
+          "title": "⚡ Top 3 TechCrunch",
+          "items": [
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3195787",
+              "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+              "published_at": "2026-12-06T21:42:49+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "startup"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3195784",
+              "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+              "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "This was probably inevitable.",
+              "published_at": "2026-12-06T21:03:40+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "senate"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3195780",
+              "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+              "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+              "published_at": "2026-12-06T20:29:22+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "nvidia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_id": "2026-12-06-1000",
       "edition_key": "morning",
       "edition_label": "Daily Morning Brief",
