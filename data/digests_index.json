@@ -1,6 +1,409 @@
 {
   "digests": [
     {
+      "edition_id": "2026-12-09-1000",
+      "edition_key": "morning",
+      "edition_label": "Daily Morning Brief",
+      "generated_at": "2026-12-09T10:00:42.735412+04:00",
+      "markdown_path": "digests/2026/12/2026-12-09-1000.md",
+      "html_path": "digests/2026/12/2026-12-09-1000.html",
+      "total_fetched": 386,
+      "total_after_dedup": 338,
+      "total_selected": 18,
+      "categories": [
+        {
+          "key": "daily_reads",
+          "title": "🎓 Daily Deep Reads (2 Educational Articles)",
+          "items": [
+            {
+              "id": "rss:ByteByteGo:https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+              "title": "How Can a Small LLM Outsmart a Bigger Model",
+              "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+              "source_name": "ByteByteGo",
+              "source_type": "rss",
+              "summary": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we’re going to understand in this article.",
+              "published_at": "2026-12-08T16:30:50+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "llm"
+              ]
+            },
+            {
+              "id": "rss:Real Python:https://realpython.com/pandas-settingwithcopywarning/",
+              "title": "SettingWithCopyWarning in pandas: Views vs Copies",
+              "url": "https://realpython.com/pandas-settingwithcopywarning/",
+              "source_name": "Real Python",
+              "source_type": "rss",
+              "summary": "Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.",
+              "published_at": "2026-12-08T14:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 4.6,
+              "final_score": 5.1,
+              "matched_keywords": [
+                "pandas"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ds_edu",
+          "title": "📊 Data Science, Statistics & Analytics (Guides & Case Studies)",
+          "items": [
+            {
+              "id": "rss:KDnuggets:https://www.kdnuggets.com/?p=211715",
+              "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+              "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+              "source_name": "KDnuggets",
+              "source_type": "rss",
+              "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and…",
+              "published_at": "2026-12-08T15:00:50+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 4.2,
+              "popularity_score": 5.2,
+              "final_score": 9.4,
+              "matched_keywords": [
+                "tutorial",
+                "how to"
+              ]
+            },
+            {
+              "id": "rss:DuckDB Blog:https://duckdb.org/2026/12/08/create-extension-repository",
+              "title": "Third-Party Extension Repositories for DuckDB",
+              "url": "https://duckdb.org/2026/12/08/create-extension-repository.html",
+              "source_name": "DuckDB Blog",
+              "source_type": "rss",
+              "summary": "DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using…",
+              "published_at": "2026-12-08T00:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 4.2,
+              "popularity_score": 4.0,
+              "final_score": 8.2,
+              "matched_keywords": [
+                "duckdb"
+              ]
+            },
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+              "title": "Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression",
+              "url": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "When large corporates rarely default, model the S&P grade: Python code for out-of-time splits, LASSO, and Somers' D, with R equivalents. The post Build a…",
+              "published_at": "2026-12-08T12:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 3.0,
+              "popularity_score": 4.6,
+              "final_score": 7.6,
+              "matched_keywords": [
+                "regression"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hackernews_top",
+          "title": "🔥 Top 10 Hacker News",
+          "items": [
+            {
+              "id": "hn:50805617",
+              "title": "Tell HN: Ten years ago I asked HN for help",
+              "url": "https://news.ycombinator.com/item?id=50805617",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "2016: 2018: 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and…",
+              "published_at": "2026-12-08T08:17:34+00:00",
+              "raw_score": 1455,
+              "secondary_metric": 245,
+              "comments_url": "https://news.ycombinator.com/item?id=50805617",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50810966",
+              "title": "Nano Banana 3",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+              "published_at": "2026-12-08T17:03:55+00:00",
+              "raw_score": 953,
+              "secondary_metric": 476,
+              "comments_url": "https://news.ycombinator.com/item?id=50810966",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50809071",
+              "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+              "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+              "published_at": "2026-12-08T14:48:53+00:00",
+              "raw_score": 782,
+              "secondary_metric": 537,
+              "comments_url": "https://news.ycombinator.com/item?id=50809071",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "claude"
+              ]
+            },
+            {
+              "id": "hn:50808749",
+              "title": "Ask HN: I'm burned out",
+              "url": "https://news.ycombinator.com/item?id=50808749",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and…",
+              "published_at": "2026-12-08T14:25:02+00:00",
+              "raw_score": 777,
+              "secondary_metric": 423,
+              "comments_url": "https://news.ycombinator.com/item?id=50808749",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "agentic"
+              ]
+            },
+            {
+              "id": "hn:50807594",
+              "title": "Security Update Regarding HashiCorp CI Systems",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 8, 2026 We are providing an update to our December 7, 2026 security…",
+              "published_at": "2026-12-08T12:57:15+00:00",
+              "raw_score": 771,
+              "secondary_metric": 331,
+              "comments_url": "https://news.ycombinator.com/item?id=50807594",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50810882",
+              "title": "The EU is sneaking Chat Control through the backdoor",
+              "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently signed into law",
+              "published_at": "2026-12-08T16:59:41+00:00",
+              "raw_score": 748,
+              "secondary_metric": 290,
+              "comments_url": "https://news.ycombinator.com/item?id=50810882",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "eu"
+              ]
+            },
+            {
+              "id": "hn:50812001",
+              "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+              "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.",
+              "published_at": "2026-12-08T18:09:27+00:00",
+              "raw_score": 557,
+              "secondary_metric": 291,
+              "comments_url": "https://news.ycombinator.com/item?id=50812001",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "anthropic"
+              ]
+            },
+            {
+              "id": "hn:50810899",
+              "title": "State of AI, 2026",
+              "url": "https://openrouter.ai/state-of-ai/2026",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "A study of 3.1 quadrillion tokens",
+              "published_at": "2026-12-08T17:00:16+00:00",
+              "raw_score": 394,
+              "secondary_metric": 134,
+              "comments_url": "https://news.ycombinator.com/item?id=50810899",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.739,
+              "final_score": 10.239,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50813095",
+              "title": "Vega",
+              "url": "https://www.nianticspatial.com/blog/vega",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "A real-world foundation model that turns customers’ visual and sensor data into spatially accurate 4D representations and locates machines within them, giving…",
+              "published_at": "2026-12-08T19:19:10+00:00",
+              "raw_score": 355,
+              "secondary_metric": 87,
+              "comments_url": "https://news.ycombinator.com/item?id=50813095",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.453,
+              "final_score": 9.953,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50810194",
+              "title": "Record number of downloads and donations for LibreOffice",
+              "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "The announcement of LibreOffice 26.8 marked a turning point for the project. The slow but steady growth in downloads and donations, which had been ongoing for…",
+              "published_at": "2026-12-08T16:11:31+00:00",
+              "raw_score": 328,
+              "secondary_metric": 84,
+              "comments_url": "https://news.ycombinator.com/item?id=50810194",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.353,
+              "final_score": 9.853,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "techcrunch_top",
+          "title": "⚡ Top 3 TechCrunch",
+          "items": [
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3196011",
+              "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+              "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+              "published_at": "2026-12-08T23:54:44+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": []
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3196616",
+              "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+              "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't…",
+              "published_at": "2026-12-08T23:06:51+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "microsoft"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3196630",
+              "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+              "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+              "published_at": "2026-12-08T22:54:27+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "startup",
+                "robotics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_id": "2026-12-08-1000",
       "edition_key": "morning",
       "edition_label": "Daily Morning Brief",
