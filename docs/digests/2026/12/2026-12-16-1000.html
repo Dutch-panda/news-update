@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2026-12-16 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="daily_reads">🎓 Daily Deep Reads (2 Educational Articles)</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="daily_reads"><h2>🎓 Daily Deep Reads (2 Educational Articles)</h2><div class="item"><a class="item-title" href="https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform" target="_blank" rel="noopener">Inside Microsoft’s AI Agent Platform</a><div class="item-meta">ByteByteGo</div><p class="item-summary">Stop attackers from exploiting your AI apps (Sponsored)</p></div><div class="item"><a class="item-title" href="https://martinfowler.com/fragments/2026-12-15.html" target="_blank" rel="noopener">Fragments: December 15</a><div class="item-meta">Martin Fowler</div><p class="item-summary">Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an…</p></div></section><section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/" target="_blank" rel="noopener">How to Fix Power BI Matrix Totals That Don&#x27;t Match the Column Sums</a><div class="item-meta">Towards Data Science</div><p class="item-summary">A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure. The post…</p></div><div class="item"><a class="item-title" href="https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment" target="_blank" rel="noopener">Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment</a><div class="item-meta">KDnuggets</div><p class="item-summary">I launched three independent AI agents to solve a miniature version of Bitcoin&#x27;s cryptographic problem and explored what their results mean for the future of…</p></div><div class="item"><a class="item-title" href="https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/" target="_blank" rel="noopener">Sarvam’s Token Factory: Strategic Pivot or Distraction?</a><div class="item-meta">Analytics Vidhya</div><p class="item-summary">IndiaAI Mission backed Sarvam with 4,096 GPUs to build a sovereign foundation model for India. But in November, Sarvam also entered the inference market…</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://github.com/lostfnm/hotd0g" target="_blank" rel="noopener">Researcher releases iOS zero-day after no response from Apple</a><div class="item-meta">Hacker News · ▲ 1,988 pts · 💬 1,028 · <a href="https://news.ycombinator.com/item?id=50906571" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Contribute to lostfnm/hotd0g development by creating an account on GitHub.</p></div><div class="item"><a class="item-title" href="https://blog.comma.ai/openpilot1.0/" target="_blank" rel="noopener">OpenPilot 1.0</a><div class="item-meta">Hacker News · ▲ 734 pts · 💬 277 · <a href="https://news.ycombinator.com/item?id=50909348" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.</p></div><div class="item"><a class="item-title" href="https://openintelligence.foundation/protect-open-models/" target="_blank" rel="noopener">We call upon Congress to protect open source and open-weight A.I.</a><div class="item-meta">Hacker News · ▲ 605 pts · 💬 235 · <a href="https://news.ycombinator.com/item?id=50913048" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=50906074" target="_blank" rel="noopener">Ask HN: How do I stop getting dumber</a><div class="item-meta">Hacker News · ▲ 596 pts · 💬 428</div><p class="item-summary">I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human…</p></div><div class="item"><a class="item-title" href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank" rel="noopener">Principles of Loop Engineering</a><div class="item-meta">Hacker News · ▲ 550 pts · 💬 364 · <a href="https://news.ycombinator.com/item?id=50903585" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Nine principles I apply when building and testing agent loops, so they keep incrementing towards better and get paused or corrected when they don&#x27;t.</p></div><div class="item"><a class="item-title" href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank" rel="noopener">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a><div class="item-meta">Hacker News · ▲ 441 pts · 💬 92 · <a href="https://news.ycombinator.com/item?id=50912948" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">Go Contributions in the LLM Era</a><div class="item-meta">Hacker News · ▲ 381 pts · 💬 134 · <a href="https://news.ycombinator.com/item?id=50905666" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Expectations of and policy for LLM-generated contributions to Go.</p></div><div class="item"><a class="item-title" href="https://www.health100.com/phr_privacy_policy" target="_blank" rel="noopener">Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</a><div class="item-meta">Hacker News · ▲ 358 pts · 💬 102 · <a href="https://news.ycombinator.com/item?id=50910525" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.</p></div><div class="item"><a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Gemini Decision 2</a><div class="item-meta">Hacker News · ▲ 324 pts · 💬 94 · <a href="https://news.ycombinator.com/item?id=50911482" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=50908326" target="_blank" rel="noopener">Ask HN: Are you using your co-workers vibecoded tools?</a><div class="item-meta">Hacker News · ▲ 298 pts · 💬 251</div><p class="item-summary">I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo…</p></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener">Meta brings Muse to India after forcing Instinct off WhatsApp</a><div class="item-meta">TechCrunch</div><p class="item-summary">Muse app will be available only on iOS in India at launch</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/" target="_blank" rel="noopener">Three former Sequoia investors raise $335M to make 20 bets on Indian founders</a><div class="item-meta">TechCrunch</div><p class="item-summary">The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/" target="_blank" rel="noopener">Cash cow? Halter’s smart collars now have it valued at $5.3B</a><div class="item-meta">TechCrunch</div><p class="item-summary">Investors have fled agtech for years, but they&#x27;re apparently still happy to bet on the cow.</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2026/12/2026-12-16-1000.html">2026-12-16 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-15-1000.html">2026-12-15 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-14-1000.html">2026-12-14 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-13-1000.html">2026-12-13 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-12-1000.html">2026-12-12 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-11-1000.html">2026-12-11 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-10-1000.html">2026-12-10 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-09-1000.html">2026-12-09 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-08-1000.html">2026-12-08 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-07-1000.html">2026-12-07 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-06-1000.html">2026-12-06 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-05-1000.html">2026-12-05 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-04-1000.html">2026-12-04 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-03-1000.html">2026-12-03 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-02-1000.html">2026-12-02 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-01-1000.html">2026-12-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-30-1000.html">2026-11-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-2300.html">2026-11-25 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-1500.html">2026-11-25 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-0800.html">2026-11-25 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-2300.html">2026-11-24 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-1500.html">2026-11-24 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-0800.html">2026-11-24 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-2300.html">2026-11-23 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-1500.html">2026-11-23 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-0800.html">2026-11-23 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-2300.html">2026-11-22 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-1500.html">2026-11-22 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-22-0800.html">2026-11-22 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-2300.html">2026-11-21 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-1500.html">2026-11-21 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-21-0800.html">2026-11-21 · Morning Update (08:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>

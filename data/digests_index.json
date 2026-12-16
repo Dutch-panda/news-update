@@ -1,6 +1,407 @@
 {
   "digests": [
     {
+      "edition_id": "2026-12-16-1000",
+      "edition_key": "morning",
+      "edition_label": "Daily Morning Brief",
+      "generated_at": "2026-12-16T10:00:30.296666+04:00",
+      "markdown_path": "digests/2026/12/2026-12-16-1000.md",
+      "html_path": "digests/2026/12/2026-12-16-1000.html",
+      "total_fetched": 397,
+      "total_after_dedup": 349,
+      "total_selected": 18,
+      "categories": [
+        {
+          "key": "daily_reads",
+          "title": "🎓 Daily Deep Reads (2 Educational Articles)",
+          "items": [
+            {
+              "id": "rss:ByteByteGo:https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+              "title": "Inside Microsoft’s AI Agent Platform",
+              "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+              "source_name": "ByteByteGo",
+              "source_type": "rss",
+              "summary": "Stop attackers from exploiting your AI apps (Sponsored)",
+              "published_at": "2026-12-15T16:30:50+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "ai agent"
+              ]
+            },
+            {
+              "id": "rss:Martin Fowler:https://martinfowler.com/fragments/2026-12-15.html",
+              "title": "Fragments: December 15",
+              "url": "https://martinfowler.com/fragments/2026-12-15.html",
+              "source_name": "Martin Fowler",
+              "source_type": "rss",
+              "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an…",
+              "published_at": "2026-12-15T14:29:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "ds_edu",
+          "title": "📊 Data Science, Statistics & Analytics (Guides & Case Studies)",
+          "items": [
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+              "title": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
+              "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure. The post…",
+              "published_at": "2026-12-15T14:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 3.0,
+              "popularity_score": 4.6,
+              "final_score": 7.6,
+              "matched_keywords": [
+                "how to"
+              ]
+            },
+            {
+              "id": "rss:KDnuggets:https://www.kdnuggets.com/?p=212329",
+              "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+              "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+              "source_name": "KDnuggets",
+              "source_type": "rss",
+              "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of…",
+              "published_at": "2026-12-15T13:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 3.0,
+              "popularity_score": 4.6,
+              "final_score": 7.6,
+              "matched_keywords": [
+                "experiment"
+              ]
+            },
+            {
+              "id": "rss:Analytics Vidhya:https://www.analyticsvidhya.com/?p=259407",
+              "title": "Sarvam’s Token Factory: Strategic Pivot or Distraction?",
+              "url": "https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/",
+              "source_name": "Analytics Vidhya",
+              "source_type": "rss",
+              "summary": "IndiaAI Mission backed Sarvam with 4,096 GPUs to build a sovereign foundation model for India. But in November, Sarvam also entered the inference market…",
+              "published_at": "2026-12-16T05:37:45+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": [
+                "inference"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hackernews_top",
+          "title": "🔥 Top 10 Hacker News",
+          "items": [
+            {
+              "id": "hn:50906571",
+              "title": "Researcher releases iOS zero-day after no response from Apple",
+              "url": "https://github.com/lostfnm/hotd0g",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+              "published_at": "2026-12-15T16:03:32+00:00",
+              "raw_score": 1988,
+              "secondary_metric": 1028,
+              "comments_url": "https://news.ycombinator.com/item?id=50906571",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "apple"
+              ]
+            },
+            {
+              "id": "hn:50909348",
+              "title": "OpenPilot 1.0",
+              "url": "https://blog.comma.ai/openpilot1.0/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+              "published_at": "2026-12-15T19:14:36+00:00",
+              "raw_score": 734,
+              "secondary_metric": 277,
+              "comments_url": "https://news.ycombinator.com/item?id=50909348",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50913048",
+              "title": "We call upon Congress to protect open source and open-weight A.I.",
+              "url": "https://openintelligence.foundation/protect-open-models/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-16T00:36:57+00:00",
+              "raw_score": 605,
+              "secondary_metric": 235,
+              "comments_url": "https://news.ycombinator.com/item?id=50913048",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "open source"
+              ]
+            },
+            {
+              "id": "hn:50906074",
+              "title": "Ask HN: How do I stop getting dumber",
+              "url": "https://news.ycombinator.com/item?id=50906074",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human…",
+              "published_at": "2026-12-15T15:26:14+00:00",
+              "raw_score": 596,
+              "secondary_metric": 428,
+              "comments_url": "https://news.ycombinator.com/item?id=50906074",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "productivity"
+              ]
+            },
+            {
+              "id": "hn:50903585",
+              "title": "Principles of Loop Engineering",
+              "url": "https://jonathannen.com/principles-of-loop-engineering/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Nine principles I apply when building and testing agent loops, so they keep incrementing towards better and get paused or corrected when they don't.",
+              "published_at": "2026-12-15T11:35:41+00:00",
+              "raw_score": 550,
+              "secondary_metric": 364,
+              "comments_url": "https://news.ycombinator.com/item?id=50903585",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.543,
+              "final_score": 10.043,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50912948",
+              "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+              "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-16T00:26:59+00:00",
+              "raw_score": 441,
+              "secondary_metric": 92,
+              "comments_url": "https://news.ycombinator.com/item?id=50912948",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50905666",
+              "title": "Go Contributions in the LLM Era",
+              "url": "https://go.dev/blog/llm-era",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Expectations of and policy for LLM-generated contributions to Go.",
+              "published_at": "2026-12-15T14:53:47+00:00",
+              "raw_score": 381,
+              "secondary_metric": 134,
+              "comments_url": "https://news.ycombinator.com/item?id=50905666",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.702,
+              "final_score": 10.202,
+              "matched_keywords": [
+                "llm"
+              ]
+            },
+            {
+              "id": "hn:50910525",
+              "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+              "url": "https://www.health100.com/phr_privacy_policy",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+              "published_at": "2026-12-15T20:48:44+00:00",
+              "raw_score": 358,
+              "secondary_metric": 102,
+              "comments_url": "https://news.ycombinator.com/item?id=50910525",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.526,
+              "final_score": 10.026,
+              "matched_keywords": [
+                "policy"
+              ]
+            },
+            {
+              "id": "hn:50911482",
+              "title": "Gemini Decision 2",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+              "published_at": "2026-12-15T22:07:20+00:00",
+              "raw_score": 324,
+              "secondary_metric": 94,
+              "comments_url": "https://news.ycombinator.com/item?id=50911482",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.384,
+              "final_score": 9.884,
+              "matched_keywords": [
+                "gemini"
+              ]
+            },
+            {
+              "id": "hn:50908326",
+              "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+              "url": "https://news.ycombinator.com/item?id=50908326",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo…",
+              "published_at": "2026-12-15T18:02:09+00:00",
+              "raw_score": 298,
+              "secondary_metric": 251,
+              "comments_url": "https://news.ycombinator.com/item?id=50908326",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.47,
+              "final_score": 9.97,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "techcrunch_top",
+          "title": "⚡ Top 3 TechCrunch",
+          "items": [
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3198325",
+              "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+              "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Muse app will be available only on iOS in India at launch",
+              "published_at": "2026-12-16T03:42:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": [
+                "meta"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3198989",
+              "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+              "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+              "published_at": "2026-12-16T00:30:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3199373",
+              "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+              "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+              "published_at": "2026-12-16T00:28:40+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_id": "2026-12-15-1000",
       "edition_key": "morning",
       "edition_label": "Daily Morning Brief",
