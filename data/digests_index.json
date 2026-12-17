@@ -1,6 +1,416 @@
 {
   "digests": [
     {
+      "edition_id": "2026-12-17-1000",
+      "edition_key": "morning",
+      "edition_label": "Daily Morning Brief",
+      "generated_at": "2026-12-17T10:00:34.515505+04:00",
+      "markdown_path": "digests/2026/12/2026-12-17-1000.md",
+      "html_path": "digests/2026/12/2026-12-17-1000.html",
+      "total_fetched": 400,
+      "total_after_dedup": 349,
+      "total_selected": 18,
+      "categories": [
+        {
+          "key": "daily_reads",
+          "title": "🎓 Daily Deep Reads (2 Educational Articles)",
+          "items": [
+            {
+              "id": "rss:ByteByteGo:https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+              "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+              "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+              "source_name": "ByteByteGo",
+              "source_type": "rss",
+              "summary": "In this article, we’ll look at how Uber improved AI agent skills.",
+              "published_at": "2026-12-16T16:30:39+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "ai agent",
+                "agentic",
+                "skill",
+                "skills"
+              ]
+            },
+            {
+              "id": "rss:Quanta Magazine:https://www.quantamagazine.org/?p=170046",
+              "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+              "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+              "source_name": "Quanta Magazine",
+              "source_type": "rss",
+              "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast…",
+              "published_at": "2026-12-16T14:55:43+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "ds_edu",
+          "title": "📊 Data Science, Statistics & Analytics (Guides & Case Studies)",
+          "items": [
+            {
+              "id": "rss:KDnuggets:https://www.kdnuggets.com/?p=211647",
+              "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+              "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+              "source_name": "KDnuggets",
+              "source_type": "rss",
+              "summary": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up…",
+              "published_at": "2026-12-16T13:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 6.0,
+              "popularity_score": 4.6,
+              "final_score": 10.6,
+              "matched_keywords": [
+                "how to",
+                "statistical",
+                "data science"
+              ]
+            },
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+              "title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
+              "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep. The post…",
+              "published_at": "2026-12-16T12:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 5.4,
+              "popularity_score": 4.6,
+              "final_score": 10.0,
+              "matched_keywords": [
+                "how to",
+                "data science",
+                "sql"
+              ]
+            },
+            {
+              "id": "rss:DuckDB Blog:https://duckdb.org/2026/12/16/dux-preview",
+              "title": "The dux Local User Interface for DuckDB (Preview)",
+              "url": "https://duckdb.org/2026/12/16/dux-preview.html",
+              "source_name": "DuckDB Blog",
+              "source_type": "rss",
+              "summary": "We're previewing dux, a new native DuckDB app for macOS and Windows. It bundles DuckDB with a local AI, so you can drag in a data file and ask questions in…",
+              "published_at": "2026-12-16T00:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 4.2,
+              "popularity_score": 4.0,
+              "final_score": 8.2,
+              "matched_keywords": [
+                "duckdb"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hackernews_top",
+          "title": "🔥 Top 10 Hacker News",
+          "items": [
+            {
+              "id": "hn:50924202",
+              "title": "The end of Anna's Archive",
+              "url": "https://annas-archive.gl/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-16T18:58:40+00:00",
+              "raw_score": 2749,
+              "secondary_metric": 676,
+              "comments_url": "https://news.ycombinator.com/item?id=50924202",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50927814",
+              "title": "I don't want your goddamn Claude output",
+              "url": "https://news.ycombinator.com/item?id=50927814",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string…",
+              "published_at": "2026-12-16T23:28:40+00:00",
+              "raw_score": 1329,
+              "secondary_metric": 596,
+              "comments_url": "https://news.ycombinator.com/item?id=50927814",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "claude"
+              ]
+            },
+            {
+              "id": "hn:50927980",
+              "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+              "url": "https://news.ycombinator.com/item?id=50927980",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your…",
+              "published_at": "2026-12-16T23:44:46+00:00",
+              "raw_score": 973,
+              "secondary_metric": 393,
+              "comments_url": "https://news.ycombinator.com/item?id=50927980",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50925154",
+              "title": "Own Your Phone",
+              "url": "https://www.ownyourphone.org/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
+              "published_at": "2026-12-16T19:58:25+00:00",
+              "raw_score": 925,
+              "secondary_metric": 265,
+              "comments_url": "https://news.ycombinator.com/item?id=50925154",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50921547",
+              "title": "Gemini Titanium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+              "published_at": "2026-12-16T16:03:28+00:00",
+              "raw_score": 672,
+              "secondary_metric": 310,
+              "comments_url": "https://news.ycombinator.com/item?id=50921547",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "gemini"
+              ]
+            },
+            {
+              "id": "hn:50921426",
+              "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+              "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-16T15:54:59+00:00",
+              "raw_score": 583,
+              "secondary_metric": 227,
+              "comments_url": "https://news.ycombinator.com/item?id=50921426",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "google"
+              ]
+            },
+            {
+              "id": "hn:50917761",
+              "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+              "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major…",
+              "published_at": "2026-12-16T11:02:32+00:00",
+              "raw_score": 564,
+              "secondary_metric": 343,
+              "comments_url": "https://news.ycombinator.com/item?id=50917761",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.571,
+              "final_score": 10.071,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50920909",
+              "title": "Opensky – Open-source alternative to OpenAI Skydive",
+              "url": "https://github.com/saadkamal/opensky",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run…",
+              "published_at": "2026-12-16T15:19:06+00:00",
+              "raw_score": 479,
+              "secondary_metric": 121,
+              "comments_url": "https://news.ycombinator.com/item?id=50920909",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.913,
+              "final_score": 10.413,
+              "matched_keywords": [
+                "openai"
+              ]
+            },
+            {
+              "id": "hn:50921788",
+              "title": "Allstate has been attacked almost continuously by AI tools",
+              "url": "https://www.allstate.com/serviceupdate",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-16T16:22:03+00:00",
+              "raw_score": 471,
+              "secondary_metric": 351,
+              "comments_url": "https://news.ycombinator.com/item?id=50921788",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.973,
+              "final_score": 10.473,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:50920167",
+              "title": "Micron and Apple expand partnership with American-made memory",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+              "published_at": "2026-12-16T14:29:14+00:00",
+              "raw_score": 458,
+              "secondary_metric": 212,
+              "comments_url": "https://news.ycombinator.com/item?id=50920167",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.942,
+              "final_score": 10.442,
+              "matched_keywords": [
+                "apple"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "techcrunch_top",
+          "title": "⚡ Top 3 TechCrunch",
+          "items": [
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3199837",
+              "title": "How Higgsfield built a fast-growing business around AI video",
+              "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+              "published_at": "2026-12-17T04:53:24+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": [
+                "startup"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3200172",
+              "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+              "published_at": "2026-12-17T01:25:21+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": [
+                "apple"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3200114",
+              "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+              "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+              "published_at": "2026-12-17T01:09:22+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 6.0,
+              "final_score": 6.5,
+              "matched_keywords": [
+                "meta"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_id": "2026-12-16-1000",
       "edition_key": "morning",
       "edition_label": "Daily Morning Brief",
