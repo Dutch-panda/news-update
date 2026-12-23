@@ -1,6 +1,410 @@
 {
   "digests": [
     {
+      "edition_id": "2026-12-23-1000",
+      "edition_key": "morning",
+      "edition_label": "Daily Morning Brief",
+      "generated_at": "2026-12-23T10:00:32.304830+04:00",
+      "markdown_path": "digests/2026/12/2026-12-23-1000.md",
+      "html_path": "digests/2026/12/2026-12-23-1000.html",
+      "total_fetched": 427,
+      "total_after_dedup": 366,
+      "total_selected": 18,
+      "categories": [
+        {
+          "key": "daily_reads",
+          "title": "🎓 Daily Deep Reads (2 Educational Articles)",
+          "items": [
+            {
+              "id": "rss:ByteByteGo:https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+              "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+              "url": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+              "source_name": "ByteByteGo",
+              "source_type": "rss",
+              "summary": "In this article, we’re going to look at this in detail.",
+              "published_at": "2026-12-22T16:30:46+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": []
+            },
+            {
+              "id": "rss:Real Python:https://realpython.com/django-social-forms-4/",
+              "title": "Build and Submit HTML Forms With Django – Part 4",
+              "url": "https://realpython.com/django-social-forms-4/",
+              "source_name": "Real Python",
+              "source_type": "rss",
+              "summary": "Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs.",
+              "published_at": "2026-12-22T14:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 4.6,
+              "final_score": 5.1,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "ds_edu",
+          "title": "📊 Data Science, Statistics & Analytics (Guides & Case Studies)",
+          "items": [
+            {
+              "id": "rss:DuckDB Blog:https://duckdb.org/2026/12/22/ziran-adi-duckdb",
+              "title": "From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB",
+              "url": "https://duckdb.org/2026/12/22/ziran-adi-duckdb.html",
+              "source_name": "DuckDB Blog",
+              "source_type": "rss",
+              "summary": "[Marco Zara](https://www.linkedin.com/in/marco-zara-7b852a89/) observed a gap between spreadsheet tools and expensive enterprise analytics platforms. He built…",
+              "published_at": "2026-12-22T00:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 4.2,
+              "popularity_score": 4.0,
+              "final_score": 8.2,
+              "matched_keywords": [
+                "analytics",
+                "duckdb"
+              ]
+            },
+            {
+              "id": "rss:KDnuggets:https://www.kdnuggets.com/?p=212533",
+              "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+              "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+              "source_name": "KDnuggets",
+              "source_type": "rss",
+              "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to…",
+              "published_at": "2026-12-22T18:25:40+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 3.0,
+              "popularity_score": 5.2,
+              "final_score": 8.2,
+              "matched_keywords": [
+                "how to"
+              ]
+            },
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+              "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
+              "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund. The post How…",
+              "published_at": "2026-12-22T12:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 3.0,
+              "popularity_score": 4.6,
+              "final_score": 7.6,
+              "matched_keywords": [
+                "how to"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hackernews_top",
+          "title": "🔥 Top 10 Hacker News",
+          "items": [
+            {
+              "id": "hn:51002442",
+              "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+              "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Not cool Claude, I'm just trying to audit the security of my own website",
+              "published_at": "2026-12-22T06:05:14+00:00",
+              "raw_score": 1701,
+              "secondary_metric": 514,
+              "comments_url": "https://news.ycombinator.com/item?id=51002442",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": [
+                "claude"
+              ]
+            },
+            {
+              "id": "hn:51008586",
+              "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+              "url": "https://mistral.ai/news/mistral-discovery/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+              "published_at": "2026-12-22T15:58:09+00:00",
+              "raw_score": 1415,
+              "secondary_metric": 275,
+              "comments_url": "https://news.ycombinator.com/item?id=51008586",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "mistral"
+              ]
+            },
+            {
+              "id": "hn:51002896",
+              "title": "Ask HN: Where did you move to from Claude Code",
+              "url": "https://news.ycombinator.com/item?id=51002896",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer…",
+              "published_at": "2026-12-22T07:21:28+00:00",
+              "raw_score": 1308,
+              "secondary_metric": 526,
+              "comments_url": "https://news.ycombinator.com/item?id=51002896",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": [
+                "claude",
+                "anthropic"
+              ]
+            },
+            {
+              "id": "hn:51012156",
+              "title": "Starship Caught",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Starship Flight 16 - (135 comments)",
+              "published_at": "2026-12-22T19:46:26+00:00",
+              "raw_score": 1301,
+              "secondary_metric": 693,
+              "comments_url": "https://news.ycombinator.com/item?id=51012156",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51004044",
+              "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+              "url": "https://news.ycombinator.com/item?id=51004044",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+              "published_at": "2026-12-22T09:36:14+00:00",
+              "raw_score": 1268,
+              "secondary_metric": 567,
+              "comments_url": "https://news.ycombinator.com/item?id=51004044",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51002983",
+              "title": "I'm canceling my Anthropic Max subscription",
+              "url": "https://news.ycombinator.com/item?id=51002983",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+              "published_at": "2026-12-22T07:34:38+00:00",
+              "raw_score": 1267,
+              "secondary_metric": 350,
+              "comments_url": "https://news.ycombinator.com/item?id=51002983",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": [
+                "anthropic"
+              ]
+            },
+            {
+              "id": "hn:51006486",
+              "title": "Linux on Apple Silicon M1-M6",
+              "url": "https://aurorasilicon.org/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.",
+              "published_at": "2026-12-22T13:38:26+00:00",
+              "raw_score": 813,
+              "secondary_metric": 667,
+              "comments_url": "https://news.ycombinator.com/item?id=51006486",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": [
+                "apple",
+                "linux"
+              ]
+            },
+            {
+              "id": "hn:51008888",
+              "title": "Tell HN: Upvote interesting stories on /newest",
+              "url": "https://news.ycombinator.com/item?id=51008888",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest…",
+              "published_at": "2026-12-22T16:16:01+00:00",
+              "raw_score": 676,
+              "secondary_metric": 78,
+              "comments_url": "https://news.ycombinator.com/item?id=51008888",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.948,
+              "final_score": 10.448,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51009951",
+              "title": "Claude Opus 5.6 requires data retention by default",
+              "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
+              "published_at": "2026-12-22T17:21:32+00:00",
+              "raw_score": 642,
+              "secondary_metric": 272,
+              "comments_url": "https://news.ycombinator.com/item?id=51009951",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "claude"
+              ]
+            },
+            {
+              "id": "hn:51006911",
+              "title": "Endometriosis: A cancer-like phenomenon",
+              "url": "https://www.intechopen.com/chapters/1241764",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Endometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation…",
+              "published_at": "2026-12-22T14:08:25+00:00",
+              "raw_score": 524,
+              "secondary_metric": 170,
+              "comments_url": "https://news.ycombinator.com/item?id=51006911",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            }
+          ]
+        },
+        {
+          "key": "techcrunch_top",
+          "title": "⚡ Top 3 TechCrunch",
+          "items": [
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3202787",
+              "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+              "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+              "published_at": "2026-12-22T21:13:30+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "capabilities"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3202768",
+              "title": "AI agents are asking questions about their consciousness",
+              "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+              "published_at": "2026-12-22T20:43:51+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "ai agents"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3202809",
+              "title": "SpaceX recovered Starship and its booster together for the first time",
+              "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+              "published_at": "2026-12-22T20:30:12+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_id": "2026-12-22-1000",
       "edition_key": "morning",
       "edition_label": "Daily Morning Brief",

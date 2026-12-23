@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2026-12-23 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="daily_reads">🎓 Daily Deep Reads (2 Educational Articles)</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="daily_reads"><h2>🎓 Daily Deep Reads (2 Educational Articles)</h2><div class="item"><a class="item-title" href="https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching" target="_blank" rel="noopener">How To Make A Stronger Model By Stitching Together Multiple Models</a><div class="item-meta">ByteByteGo</div><p class="item-summary">In this article, we’re going to look at this in detail.</p></div><div class="item"><a class="item-title" href="https://realpython.com/django-social-forms-4/" target="_blank" rel="noopener">Build and Submit HTML Forms With Django – Part 4</a><div class="item-meta">Real Python</div><p class="item-summary">Finish your social network by building Django forms in this tutorial. You&#x27;ll submit dweets, display helpful error messages, and set up dynamic URLs.</p></div></section><section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://duckdb.org/2026/12/22/ziran-adi-duckdb.html" target="_blank" rel="noopener">From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB</a><div class="item-meta">DuckDB Blog</div><p class="item-summary">[Marco Zara](https://www.linkedin.com/in/marco-zara-7b852a89/) observed a gap between spreadsheet tools and expensive enterprise analytics platforms. He built…</p></div><div class="item"><a class="item-title" href="https://www.kdnuggets.com/abacus-ai-for-business-automation" target="_blank" rel="noopener">AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples</a><div class="item-meta">KDnuggets</div><p class="item-summary">Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to…</p></div><div class="item"><a class="item-title" href="https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/" target="_blank" rel="noopener">How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown</a><div class="item-meta">Towards Data Science</div><p class="item-summary">With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund. The post How…</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank" rel="noopener">Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”</a><div class="item-meta">Hacker News · ▲ 1,701 pts · 💬 514 · <a href="https://news.ycombinator.com/item?id=51002442" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Not cool Claude, I&#x27;m just trying to audit the security of my own website</p></div><div class="item"><a class="item-title" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Mistral Discovery: Frontier AI in the hands of scientists</a><div class="item-meta">Hacker News · ▲ 1,415 pts · 💬 275 · <a href="https://news.ycombinator.com/item?id=51008586" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noopener">Ask HN: Where did you move to from Claude Code</a><div class="item-meta">Hacker News · ▲ 1,308 pts · 💬 526</div><p class="item-summary">For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer…</p></div><div class="item"><a class="item-title" href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" target="_blank" rel="noopener">Starship Caught</a><div class="item-meta">Hacker News · ▲ 1,301 pts · 💬 693 · <a href="https://news.ycombinator.com/item?id=51012156" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Starship Flight 16 - (135 comments)</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51004044" target="_blank" rel="noopener">Ask HN: Any way we could have an additional, non-AI frontpage?</a><div class="item-meta">Hacker News · ▲ 1,268 pts · 💬 567</div><p class="item-summary">Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51002983" target="_blank" rel="noopener">I&#x27;m canceling my Anthropic Max subscription</a><div class="item-meta">Hacker News · ▲ 1,267 pts · 💬 350</div><p class="item-summary">In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p></div><div class="item"><a class="item-title" href="https://aurorasilicon.org/" target="_blank" rel="noopener">Linux on Apple Silicon M1-M6</a><div class="item-meta">Hacker News · ▲ 813 pts · 💬 667 · <a href="https://news.ycombinator.com/item?id=51006486" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51008888" target="_blank" rel="noopener">Tell HN: Upvote interesting stories on /newest</a><div class="item-meta">Hacker News · ▲ 676 pts · 💬 78</div><p class="item-summary">Friendly reminder: You can influence what appears on the HN frontpage. Use the &quot;upvote&quot; triangle button next to any story to boost its points. The /newest…</p></div><div class="item"><a class="item-title" href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener">Claude Opus 5.6 requires data retention by default</a><div class="item-meta">Hacker News · ▲ 642 pts · 💬 272 · <a href="https://news.ycombinator.com/item?id=51009951" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">How data retention works with Opus 5.6 for businesses. Consumer plans don&#x27;t change.</p></div><div class="item"><a class="item-title" href="https://www.intechopen.com/chapters/1241764" target="_blank" rel="noopener">Endometriosis: A cancer-like phenomenon</a><div class="item-meta">Hacker News · ▲ 524 pts · 💬 170 · <a href="https://news.ycombinator.com/item?id=51006911" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Endometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation…</p></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" target="_blank" rel="noopener">Friend’s AI pendant now does errands — for a whopping $999 a month</a><div class="item-meta">TechCrunch</div><p class="item-summary">The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/" target="_blank" rel="noopener">AI agents are asking questions about their consciousness</a><div class="item-meta">TechCrunch</div><p class="item-summary">AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" target="_blank" rel="noopener">SpaceX recovered Starship and its booster together for the first time</a><div class="item-meta">TechCrunch</div><p class="item-summary">SpaceX&#x27;s 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2026/12/2026-12-23-1000.html">2026-12-23 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-22-1000.html">2026-12-22 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-21-1000.html">2026-12-21 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-20-1000.html">2026-12-20 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-19-1000.html">2026-12-19 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-18-1000.html">2026-12-18 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-17-1000.html">2026-12-17 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-16-1000.html">2026-12-16 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-15-1000.html">2026-12-15 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-14-1000.html">2026-12-14 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-13-1000.html">2026-12-13 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-12-1000.html">2026-12-12 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-11-1000.html">2026-12-11 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-10-1000.html">2026-12-10 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-09-1000.html">2026-12-09 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-08-1000.html">2026-12-08 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-07-1000.html">2026-12-07 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-06-1000.html">2026-12-06 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-05-1000.html">2026-12-05 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-04-1000.html">2026-12-04 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-03-1000.html">2026-12-03 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-02-1000.html">2026-12-02 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-01-1000.html">2026-12-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-30-1000.html">2026-11-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-2300.html">2026-11-25 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-1500.html">2026-11-25 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-0800.html">2026-11-25 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-2300.html">2026-11-24 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-1500.html">2026-11-24 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-0800.html">2026-11-24 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-2300.html">2026-11-23 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-1500.html">2026-11-23 · Afternoon Update (15:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>
