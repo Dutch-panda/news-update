@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2026-12-24 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="daily_reads">🎓 Daily Deep Reads (2 Educational Articles)</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="daily_reads"><h2>🎓 Daily Deep Reads (2 Educational Articles)</h2><div class="item"><a class="item-title" href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/" target="_blank" rel="noopener">The Year Mathematics Changed Forever</a><div class="item-meta">Quanta Magazine</div><p class="item-summary">This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The…</p></div><div class="item"><a class="item-title" href="https://realpython.com/platformer-python-arcade/" target="_blank" rel="noopener">Build a Platform Game in Python With Arcade</a><div class="item-meta">Real Python</div><p class="item-summary">Build a platform game with the Python arcade library. You&#x27;ll design levels, source game assets, and add advanced features like enemies and joysticks.</p></div></section><section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://duckdb.org/2026/12/23/hex-agent-infrastructure.html" target="_blank" rel="noopener">From SQL Bridge to Agent Infrastructure: DuckDB at Hex</a><div class="item-meta">DuckDB Blog</div><p class="item-summary">[Hex](https://hex.tech/) first adopted DuckDB in 2021 to let analysts query Python DataFrames with SQL. Today, it helps power an AI analytics platform where…</p></div><div class="item"><a class="item-title" href="https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/" target="_blank" rel="noopener">How to Share Claude Dashboards With Row-Level Security on Google Cloud</a><div class="item-meta">Towards Data Science</div><p class="item-summary">A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers. The post…</p></div><div class="item"><a class="item-title" href="https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/" target="_blank" rel="noopener">Promptfoo in Action: Catching Prompt Injection Before It Reaches Production</a><div class="item-meta">Analytics Vidhya</div><p class="item-summary">Imagine an AI assistant that reviews expense claims, reads receipts, and recommends APPROVE or REVIEW based on a simple rule: claims above $75 must go to a…</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51019938" target="_blank" rel="noopener">Tell HN: Claude is stopping my everything</a><div class="item-meta">Hacker News · ▲ 1,595 pts · 💬 721</div><p class="item-summary">Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore…</p></div><div class="item"><a class="item-title" href="https://eieio.games/shellvetica/" target="_blank" rel="noopener">Shellvetica</a><div class="item-meta">Hacker News · ▲ 1,005 pts · 💬 140 · <a href="https://news.ycombinator.com/item?id=51025885" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">a portable operating system that runs inside a font</p></div><div class="item"><a class="item-title" href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html" target="_blank" rel="noopener">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a><div class="item-meta">Hacker News · ▲ 573 pts · 💬 185 · <a href="https://news.ycombinator.com/item?id=51022703" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and…</p></div><div class="item"><a class="item-title" href="https://github.com/minimaxir/hacker-news-undocumented" target="_blank" rel="noopener">Undocumented Hacker News Features</a><div class="item-meta">Hacker News · ▲ 554 pts · 💬 164 · <a href="https://news.ycombinator.com/item?id=51022690" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ. - minimaxir/hacker-news-undocumented</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51020354" target="_blank" rel="noopener">Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?</a><div class="item-meta">Hacker News · ▲ 520 pts · 💬 426</div><p class="item-summary">I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of…</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51027707" target="_blank" rel="noopener">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a><div class="item-meta">Hacker News · ▲ 516 pts · 💬 203</div><p class="item-summary">Today I have been doing a fun, Christmas-themed mini CTF: Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic…</p></div><div class="item"><a class="item-title" href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank" rel="noopener">Moonshot Kimi 3.2 Flash</a><div class="item-meta">Hacker News · ▲ 500 pts · 💬 170 · <a href="https://news.ycombinator.com/item?id=51019176" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a…</p></div><div class="item"><a class="item-title" href="https://www.adriankrebs.ch/hn-lab-sentiment/" target="_blank" rel="noopener">Show HN: Tracking HN sentiment on AI labs and their models</a><div class="item-meta">Hacker News · ▲ 394 pts · 💬 182 · <a href="https://news.ycombinator.com/item?id=51026332" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.</p></div><div class="item"><a class="item-title" href="https://micjm.com/blog/opus-5.6-most-condescending/" target="_blank" rel="noopener">Opus 5.6 passes Opus 5.5 as most condescending model</a><div class="item-meta">Hacker News · ▲ 354 pts · 💬 194 · <a href="https://news.ycombinator.com/item?id=51030873" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top…</p></div><div class="item"><a class="item-title" href="https://www.filfre.net/2026/12/baldurs-gate-ii/" target="_blank" rel="noopener">Baldur&#x27;s Gate II</a><div class="item-meta">Hacker News · ▲ 349 pts · 💬 174 · <a href="https://news.ycombinator.com/item?id=51019482" target="_blank" rel="noopener">HN Discussion</a></div></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</a><div class="item-meta">TechCrunch</div><p class="item-summary">&quot;Models are now smarter than people in some important ways,&quot; Altman wrote in a post on X.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/" target="_blank" rel="noopener">Tesla delivers its first Cybercab to a private customer</a><div class="item-meta">TechCrunch</div><p class="item-summary">The delivery marks the company&#x27;s first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal…</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" target="_blank" rel="noopener">Inside Anthropic, AI agents run the show and humans try to catch up</a><div class="item-meta">TechCrunch</div><p class="item-summary">Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two…</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2026/12/2026-12-24-1000.html">2026-12-24 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-23-1000.html">2026-12-23 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-22-1000.html">2026-12-22 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-21-1000.html">2026-12-21 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-20-1000.html">2026-12-20 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-19-1000.html">2026-12-19 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-18-1000.html">2026-12-18 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-17-1000.html">2026-12-17 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-16-1000.html">2026-12-16 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-15-1000.html">2026-12-15 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-14-1000.html">2026-12-14 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-13-1000.html">2026-12-13 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-12-1000.html">2026-12-12 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-11-1000.html">2026-12-11 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-10-1000.html">2026-12-10 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-09-1000.html">2026-12-09 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-08-1000.html">2026-12-08 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-07-1000.html">2026-12-07 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-06-1000.html">2026-12-06 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-05-1000.html">2026-12-05 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-04-1000.html">2026-12-04 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-03-1000.html">2026-12-03 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-02-1000.html">2026-12-02 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-01-1000.html">2026-12-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-30-1000.html">2026-11-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-2300.html">2026-11-25 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-1500.html">2026-11-25 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-0800.html">2026-11-25 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-2300.html">2026-11-24 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-1500.html">2026-11-24 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-24-0800.html">2026-11-24 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-23-2300.html">2026-11-23 · Night Update (23:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>
