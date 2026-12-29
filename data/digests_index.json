@@ -1,6 +1,414 @@
 {
   "digests": [
     {
+      "edition_id": "2026-12-29-1000",
+      "edition_key": "morning",
+      "edition_label": "Daily Morning Brief",
+      "generated_at": "2026-12-29T10:00:34.118571+04:00",
+      "markdown_path": "digests/2026/12/2026-12-29-1000.md",
+      "html_path": "digests/2026/12/2026-12-29-1000.html",
+      "total_fetched": 339,
+      "total_after_dedup": 280,
+      "total_selected": 18,
+      "categories": [
+        {
+          "key": "daily_reads",
+          "title": "🎓 Daily Deep Reads (2 Educational Articles)",
+          "items": [
+            {
+              "id": "rss:ByteByteGo:https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+              "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+              "url": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+              "source_name": "ByteByteGo",
+              "source_type": "rss",
+              "summary": "In this article, we’re going to look at how they built Andromeda.",
+              "published_at": "2026-12-28T16:30:59+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "meta"
+              ]
+            },
+            {
+              "id": "rss:Real Python:https://realpython.com/full-stack-python/",
+              "title": "Full Stack Python: Why JavaScript Is Worth Learning",
+              "url": "https://realpython.com/full-stack-python/",
+              "source_name": "Real Python",
+              "source_type": "rss",
+              "summary": "Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here's why it's worth learning, and where to start on RealJS.",
+              "published_at": "2026-12-28T14:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "daily_reads",
+              "language": "",
+              "assigned_category": "daily_reads",
+              "relevance_score": 0.5,
+              "popularity_score": 4.6,
+              "final_score": 5.1,
+              "matched_keywords": [
+                "python"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ds_edu",
+          "title": "📊 Data Science, Statistics & Analytics (Guides & Case Studies)",
+          "items": [
+            {
+              "id": "rss:DuckDB Blog:https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027",
+              "title": "Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences",
+              "url": "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
+              "source_name": "DuckDB Blog",
+              "source_type": "rss",
+              "summary": "The DuckDB Korea User Group Community is expanding its program in 2027, with weekly online meetups starting on January 30, quarterly in-person workshops in…",
+              "published_at": "2026-12-29T00:00:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 4.2,
+              "popularity_score": 5.2,
+              "final_score": 9.4,
+              "matched_keywords": [
+                "duckdb"
+              ]
+            },
+            {
+              "id": "rss:Analytics Vidhya:https://www.analyticsvidhya.com/?p=259793",
+              "title": "10 Most Downloaded Hugging Face Datasets Created in 2026",
+              "url": "https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/",
+              "source_name": "Analytics Vidhya",
+              "source_type": "rss",
+              "summary": "Would you download a 17.5 TB dataset to teach a robot how to pick something up? Thankfully, you can start with a single task. The more interesting question is…",
+              "published_at": "2026-12-28T07:32:18+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 1.2,
+              "popularity_score": 4.6,
+              "final_score": 5.8,
+              "matched_keywords": [
+                "how to"
+              ]
+            },
+            {
+              "id": "rss:Towards Data Science:https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+              "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+              "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+              "source_name": "Towards Data Science",
+              "source_type": "rss",
+              "summary": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs. Cheap…",
+              "published_at": "2026-12-28T14:36:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "data_science",
+              "language": "",
+              "assigned_category": "ds_edu",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "gpt-",
+                "claude",
+                "mistral"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hackernews_top",
+          "title": "🔥 Top 10 Hacker News",
+          "items": [
+            {
+              "id": "hn:51086611",
+              "title": "Anthropic is stealing researchers' work and banning their accounts?",
+              "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-28T12:36:17+00:00",
+              "raw_score": 1948,
+              "secondary_metric": 566,
+              "comments_url": "https://news.ycombinator.com/item?id=51086611",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": [
+                "anthropic"
+              ]
+            },
+            {
+              "id": "hn:51093837",
+              "title": "Time to DeClaude",
+              "url": "https://de-claude.net/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.",
+              "published_at": "2026-12-28T20:36:07+00:00",
+              "raw_score": 1493,
+              "secondary_metric": 332,
+              "comments_url": "https://news.ycombinator.com/item?id=51093837",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51083354",
+              "title": "US launches airstrikes on Cuba",
+              "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike…",
+              "published_at": "2026-12-28T07:39:31+00:00",
+              "raw_score": 970,
+              "secondary_metric": 2098,
+              "comments_url": "https://news.ycombinator.com/item?id=51083354",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.6,
+              "final_score": 10.1,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51093851",
+              "title": "Check if Claude Desktop's hidden device check ran on your computer",
+              "url": "https://github.com/LayoutXML/Umber-Finch-check",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check",
+              "published_at": "2026-12-28T20:36:56+00:00",
+              "raw_score": 844,
+              "secondary_metric": 298,
+              "comments_url": "https://news.ycombinator.com/item?id=51093851",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "claude"
+              ]
+            },
+            {
+              "id": "hn:51090336",
+              "title": "Claymation with Three.js",
+              "url": "https://github.com/fournarin/claymation",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation",
+              "published_at": "2026-12-28T16:52:49+00:00",
+              "raw_score": 749,
+              "secondary_metric": 131,
+              "comments_url": "https://news.ycombinator.com/item?id=51090336",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51093501",
+              "title": "Linux man-pages are no longer maintained due to lack of funding",
+              "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-28T20:16:25+00:00",
+              "raw_score": 715,
+              "secondary_metric": 344,
+              "comments_url": "https://news.ycombinator.com/item?id=51093501",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "funding",
+                "linux"
+              ]
+            },
+            {
+              "id": "hn:51090466",
+              "title": "Major breach of Ansible's official registry",
+              "url": "https://lava.security/blog/ansible-galaxy-compromise",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "Lava uncovered an exploited zero-day in Ansible’s official registry, a supply chain risk for organizations worldwide. See how to verify your collections.",
+              "published_at": "2026-12-28T17:00:54+00:00",
+              "raw_score": 519,
+              "secondary_metric": 135,
+              "comments_url": "https://news.ycombinator.com/item?id=51090466",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "breach"
+              ]
+            },
+            {
+              "id": "hn:51093131",
+              "title": "The Mind of a DeepSeek Engineer",
+              "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels…",
+              "published_at": "2026-12-28T19:51:59+00:00",
+              "raw_score": 433,
+              "secondary_metric": 228,
+              "comments_url": "https://news.ycombinator.com/item?id=51093131",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.88,
+              "final_score": 10.38,
+              "matched_keywords": [
+                "deepseek"
+              ]
+            },
+            {
+              "id": "hn:51092981",
+              "title": "What will enter the public domain in 2027?",
+              "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "At the start of each year, on January 1st, a new crop of works enter the public domain. Find our highlights of what lies in store for 2027 here.",
+              "published_at": "2026-12-28T19:39:32+00:00",
+              "raw_score": 384,
+              "secondary_metric": 119,
+              "comments_url": "https://news.ycombinator.com/item?id=51092981",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 9.664,
+              "final_score": 10.164,
+              "matched_keywords": []
+            },
+            {
+              "id": "hn:51097445",
+              "title": "Removing a fraud prevention test from Claude",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+              "source_name": "Hacker News",
+              "source_type": "hn",
+              "summary": "",
+              "published_at": "2026-12-29T01:18:53+00:00",
+              "raw_score": 295,
+              "secondary_metric": 206,
+              "comments_url": "https://news.ycombinator.com/item?id=51097445",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "hackernews_top",
+              "relevance_score": 0.5,
+              "popularity_score": 10.0,
+              "final_score": 10.5,
+              "matched_keywords": [
+                "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "techcrunch_top",
+          "title": "⚡ Top 3 TechCrunch",
+          "items": [
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3203814",
+              "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+              "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to…",
+              "published_at": "2026-12-28T22:30:28+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": []
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3201834",
+              "title": "Can a word-guessing game keep AI under control?",
+              "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+              "published_at": "2026-12-28T21:27:00+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "capabilities"
+              ]
+            },
+            {
+              "id": "rss:TechCrunch:https://techcrunch.com/?p=3203806",
+              "title": "Megaspeed now faces criminal charges in Singapore",
+              "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+              "source_name": "TechCrunch",
+              "source_type": "rss",
+              "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia…",
+              "published_at": "2026-12-28T21:24:37+00:00",
+              "raw_score": 0,
+              "secondary_metric": 0,
+              "comments_url": "",
+              "default_category": "trending_tech",
+              "language": "",
+              "assigned_category": "techcrunch_top",
+              "relevance_score": 0.5,
+              "popularity_score": 5.2,
+              "final_score": 5.7,
+              "matched_keywords": [
+                "nvidia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "edition_id": "2026-12-28-1000",
       "edition_key": "morning",
       "edition_label": "Daily Morning Brief",

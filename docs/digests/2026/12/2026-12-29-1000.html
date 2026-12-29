@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2026-12-29 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="daily_reads">🎓 Daily Deep Reads (2 Educational Articles)</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="daily_reads"><h2>🎓 Daily Deep Reads (2 Educational Articles)</h2><div class="item"><a class="item-title" href="https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more" target="_blank" rel="noopener">How Meta’s Andromeda Evaluates More Than a Billion Ads per Second</a><div class="item-meta">ByteByteGo</div><p class="item-summary">In this article, we’re going to look at how they built Andromeda.</p></div><div class="item"><a class="item-title" href="https://realpython.com/full-stack-python/" target="_blank" rel="noopener">Full Stack Python: Why JavaScript Is Worth Learning</a><div class="item-meta">Real Python</div><p class="item-summary">Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here&#x27;s why it&#x27;s worth learning, and where to start on RealJS.</p></div></section><section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html" target="_blank" rel="noopener">Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences</a><div class="item-meta">DuckDB Blog</div><p class="item-summary">The DuckDB Korea User Group Community is expanding its program in 2027, with weekly online meetups starting on January 30, quarterly in-person workshops in…</p></div><div class="item"><a class="item-title" href="https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/" target="_blank" rel="noopener">10 Most Downloaded Hugging Face Datasets Created in 2026</a><div class="item-meta">Analytics Vidhya</div><p class="item-summary">Would you download a 17.5 TB dataset to teach a robot how to pick something up? Thankfully, you can start with a single task. The more interesting question is…</p></div><div class="item"><a class="item-title" href="https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/" target="_blank" rel="noopener">Extraction Models vs. Cheap LLMs: What You Get for the Lower Price</a><div class="item-meta">Towards Data Science</div><p class="item-summary">I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs. Cheap…</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://twitter.com/centendwiz/status/2137249654743941211" target="_blank" rel="noopener">Anthropic is stealing researchers&#x27; work and banning their accounts?</a><div class="item-meta">Hacker News · ▲ 1,948 pts · 💬 566 · <a href="https://news.ycombinator.com/item?id=51086611" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://de-claude.net/" target="_blank" rel="noopener">Time to DeClaude</a><div class="item-meta">Hacker News · ▲ 1,493 pts · 💬 332 · <a href="https://news.ycombinator.com/item?id=51093837" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.</p></div><div class="item"><a class="item-title" href="https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1" target="_blank" rel="noopener">US launches airstrikes on Cuba</a><div class="item-meta">Hacker News · ▲ 970 pts · 💬 2,098 · <a href="https://news.ycombinator.com/item?id=51083354" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike…</p></div><div class="item"><a class="item-title" href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener">Check if Claude Desktop&#x27;s hidden device check ran on your computer</a><div class="item-meta">Hacker News · ▲ 844 pts · 💬 298 · <a href="https://news.ycombinator.com/item?id=51093851" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Check whether Claude Desktop&#x27;s hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check</p></div><div class="item"><a class="item-title" href="https://github.com/fournarin/claymation" target="_blank" rel="noopener">Claymation with Three.js</a><div class="item-meta">Hacker News · ▲ 749 pts · 💬 131 · <a href="https://news.ycombinator.com/item?id=51090336" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation</p></div><div class="item"><a class="item-title" href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/" target="_blank" rel="noopener">Linux man-pages are no longer maintained due to lack of funding</a><div class="item-meta">Hacker News · ▲ 715 pts · 💬 344 · <a href="https://news.ycombinator.com/item?id=51093501" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://lava.security/blog/ansible-galaxy-compromise" target="_blank" rel="noopener">Major breach of Ansible&#x27;s official registry</a><div class="item-meta">Hacker News · ▲ 519 pts · 💬 135 · <a href="https://news.ycombinator.com/item?id=51090466" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Lava uncovered an exploited zero-day in Ansible’s official registry, a supply chain risk for organizations worldwide. See how to verify your collections.</p></div><div class="item"><a class="item-title" href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank" rel="noopener">The Mind of a DeepSeek Engineer</a><div class="item-meta">Hacker News · ▲ 433 pts · 💬 228 · <a href="https://news.ycombinator.com/item?id=51093131" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels…</p></div><div class="item"><a class="item-title" href="https://publicdomainreview.org/features/entering-the-public-domain/2027/" target="_blank" rel="noopener">What will enter the public domain in 2027?</a><div class="item-meta">Hacker News · ▲ 384 pts · 💬 119 · <a href="https://news.ycombinator.com/item?id=51092981" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">At the start of each year, on January 1st, a new crop of works enter the public domain. Find our highlights of what lies in store for 2027 here.</p></div><div class="item"><a class="item-title" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Removing a fraud prevention test from Claude</a><div class="item-meta">Hacker News · ▲ 295 pts · 💬 206 · <a href="https://news.ycombinator.com/item?id=51097445" target="_blank" rel="noopener">HN Discussion</a></div></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/" target="_blank" rel="noopener">AI’s gift to workers in 2027 could be more security holes to patch</a><div class="item-meta">TechCrunch</div><p class="item-summary">AI hasn&#x27;t brought a job apocalypse yet, but it&#x27;s squeezing junior programmers while creating construction work and, potentially, more demand for people to…</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" target="_blank" rel="noopener">Can a word-guessing game keep AI under control?</a><div class="item-meta">TechCrunch</div><p class="item-summary">Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&#x27;s not as simple as it sounds.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/" target="_blank" rel="noopener">Megaspeed now faces criminal charges in Singapore</a><div class="item-meta">TechCrunch</div><p class="item-summary">Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia…</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2026/12/2026-12-29-1000.html">2026-12-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-28-1000.html">2026-12-28 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-27-1000.html">2026-12-27 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-26-1000.html">2026-12-26 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-24-1000.html">2026-12-24 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-23-1000.html">2026-12-23 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-22-1000.html">2026-12-22 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-21-1000.html">2026-12-21 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-20-1000.html">2026-12-20 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-19-1000.html">2026-12-19 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-18-1000.html">2026-12-18 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-17-1000.html">2026-12-17 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-16-1000.html">2026-12-16 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-15-1000.html">2026-12-15 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-14-1000.html">2026-12-14 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-13-1000.html">2026-12-13 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-12-1000.html">2026-12-12 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-11-1000.html">2026-12-11 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-10-1000.html">2026-12-10 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-09-1000.html">2026-12-09 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-08-1000.html">2026-12-08 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-07-1000.html">2026-12-07 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-06-1000.html">2026-12-06 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-05-1000.html">2026-12-05 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-04-1000.html">2026-12-04 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-03-1000.html">2026-12-03 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-02-1000.html">2026-12-02 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-01-1000.html">2026-12-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-30-1000.html">2026-11-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-2300.html">2026-11-25 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-1500.html">2026-11-25 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-25-0800.html">2026-11-25 · Morning Update (08:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>
