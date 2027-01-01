@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Trends Digest</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #263348;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: #0ea5e922;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-hover: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0284c7;
+    --pill-bg: #e0f2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header a { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.controls input[type="search"] {
+  flex: 1 1 220px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pill.active {
+  background: var(--pill-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.category-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.45rem;
+}
+.item {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.item-title {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.item-title:hover { text-decoration: underline; }
+.item-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+.item-meta a { color: var(--accent); text-decoration: none; }
+.item-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+aside .archive-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+aside h3 { margin: 0 0 0.75rem; font-size: 1rem; }
+aside ul { list-style: none; padding: 0; margin: 0; }
+aside li { margin-bottom: 0.55rem; font-size: 0.88rem; }
+aside a { color: var(--accent); text-decoration: none; }
+aside a.current { font-weight: 700; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1><a href="../../../index.html">📡 News &amp; Trends Digest</a></h1>
+        <div class="meta">Daily Morning Brief · 2027-01-01 10:00</div>
+      </div>
+      <div class="meta">Hacker News · GitHub · Tech &amp; World RSS</div>
+    </header>
+    <div class="layout">
+      <main>
+        <div class="controls"><input id="search-input" type="search" placeholder="Filter stories, repos, or keywords…"><button class="pill active" data-cat="all">All</button><button class="pill" data-cat="daily_reads">🎓 Daily Deep Reads (2 Educational Articles)</button><button class="pill" data-cat="ds_edu">📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</button><button class="pill" data-cat="hackernews_top">🔥 Top 10 Hacker News</button><button class="pill" data-cat="techcrunch_top">⚡ Top 3 TechCrunch</button></div>
+        <section class="category-card" data-cat="daily_reads"><h2>🎓 Daily Deep Reads (2 Educational Articles)</h2><div class="item"><a class="item-title" href="https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the" target="_blank" rel="noopener">The Hidden Infrastructure of the Internet</a><div class="item-meta">ByteByteGo</div><p class="item-summary">In this article, we’re going to look at this hidden layer in detail.</p></div><div class="item"><a class="item-title" href="https://realpython.com/python-type-hints-multiple-types/" target="_blank" rel="noopener">How to Use Type Hints for Multiple Return Types in Python</a><div class="item-meta">Real Python</div><p class="item-summary">Learn to use Python type hints for multiple return types, including unions, tuples, callbacks, generators, and type aliases, and check them with mypy.</p></div></section><section class="category-card" data-cat="ds_edu"><h2>📊 Data Science, Statistics &amp; Analytics (Guides &amp; Case Studies)</h2><div class="item"><a class="item-title" href="https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026/" target="_blank" rel="noopener">Top 10 Most Downloaded Open-Weight Model Repositories of 2026</a><div class="item-meta">Analytics Vidhya</div><p class="item-summary">If three people package the same model for three different runtimes, which one gets the download? On Hugging Face, each repository gets its own counter. That…</p></div><div class="item"><a class="item-title" href="https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/" target="_blank" rel="noopener">Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs</a><div class="item-meta">Towards Data Science</div><p class="item-summary">Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge. The…</p></div><div class="item"><a class="item-title" href="https://flowingdata.com/2026/12/31/process-420-flowingdata-2026/" target="_blank" rel="noopener">✚ FlowingData, 2026.</a><div class="item-meta">FlowingData</div><p class="item-summary">In the final FlowingData newsletter for the year, we look back at our rapidly changing processes and what&#x27;s on the slate for next year. Tags: annual review</p></div></section><section class="category-card" data-cat="hackernews_top"><h2>🔥 Top 10 Hacker News</h2><div class="item"><a class="item-title" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener">ChatGPT Desktop uploads local code with training and analytics off</a><div class="item-meta">Hacker News · ▲ 1,368 pts · 💬 479 · <a href="https://news.ycombinator.com/item?id=51133672" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event.</p></div><div class="item"><a class="item-title" href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" rel="noopener">Claude Sift Beacon Evidence</a><div class="item-meta">Hacker News · ▲ 1,349 pts · 💬 2 · <a href="https://news.ycombinator.com/item?id=51130170" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.</p></div><div class="item"><a class="item-title" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">Grok 5</a><div class="item-meta">Hacker News · ▲ 865 pts · 💬 615 · <a href="https://news.ycombinator.com/item?id=51138528" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">Our new frontier model for coding and knowledge work.</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51130763" target="_blank" rel="noopener">Tell HN: Happy New Year</a><div class="item-meta">Hacker News · ▲ 743 pts · 💬 254</div><p class="item-summary">from sympy import nextprime print(nextprime(2017))</p></div><div class="item"><a class="item-title" href="https://river.ai/river-1-base" target="_blank" rel="noopener">River-1-Base: 2.66T-parameter open-weight model</a><div class="item-meta">Hacker News · ▲ 740 pts · 💬 180 · <a href="https://news.ycombinator.com/item?id=51136885" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at…</p></div><div class="item"><a class="item-title" href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite" target="_blank" rel="noopener">Sri Lankan &#x27;academy&#x27; trains hundreds to flood Britain with AI-generated hate</a><div class="item-meta">Hacker News · ▲ 507 pts · 💬 514 · <a href="https://news.ycombinator.com/item?id=51130327" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51131916" target="_blank" rel="noopener">4chan has now banned real pornography site-wide</a><div class="item-meta">Hacker News · ▲ 467 pts · 💬 738</div><p class="item-summary">Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual…</p></div><div class="item"><a class="item-title" href="https://awfulaitools.com/blog" target="_blank" rel="noopener">Most frontier labs are tracking you, and you cannot stop them</a><div class="item-meta">Hacker News · ▲ 450 pts · 💬 231 · <a href="https://news.ycombinator.com/item?id=51135759" target="_blank" rel="noopener">HN Discussion</a></div></div><div class="item"><a class="item-title" href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank" rel="noopener">WhatsApp&#x27;s metadata collection undermines end-to-end encryption</a><div class="item-meta">Hacker News · ▲ 447 pts · 💬 162 · <a href="https://news.ycombinator.com/item?id=51129195" target="_blank" rel="noopener">HN Discussion</a></div><p class="item-summary">We reverse engineered WhatsApp for Mac and found a 198-field analytics record for a single conversation. We ran the code to see what goes into it.</p></div><div class="item"><a class="item-title" href="https://news.ycombinator.com/item?id=51139671" target="_blank" rel="noopener">Tell HN: Opus 5.5 is aggressively checking licenses</a><div class="item-meta">Hacker News · ▲ 436 pts · 💬 327</div><p class="item-summary">Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states…</p></div></section><section class="category-card" data-cat="techcrunch_top"><h2>⚡ Top 3 TechCrunch</h2><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank" rel="noopener">The government squeezes in one more startup stake before 2027</a><div class="item-meta">TechCrunch</div><p class="item-summary">The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank" rel="noopener">AI is coming up with math that even experts find strange</a><div class="item-meta">TechCrunch</div><p class="item-summary">AI may be coming up with ideas of its own now, including a strange new kind of math.</p></div><div class="item"><a class="item-title" href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank" rel="noopener">The AI graveyard: a running list of projects and startups that didn’t make it</a><div class="item-meta">TechCrunch</div><p class="item-summary">From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations.</p></div></section>
+      </main>
+      <aside>
+        <div class="archive-box">
+          <h3>Past Editions</h3>
+          <ul><li><a class="current" href="../../../digests/2027/01/2027-01-01-1000.html">2027-01-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-31-1000.html">2026-12-31 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-30-1000.html">2026-12-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-29-1000.html">2026-12-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-28-1000.html">2026-12-28 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-27-1000.html">2026-12-27 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-26-1000.html">2026-12-26 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-24-1000.html">2026-12-24 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-23-1000.html">2026-12-23 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-22-1000.html">2026-12-22 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-21-1000.html">2026-12-21 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-20-1000.html">2026-12-20 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-19-1000.html">2026-12-19 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-18-1000.html">2026-12-18 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-17-1000.html">2026-12-17 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-16-1000.html">2026-12-16 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-15-1000.html">2026-12-15 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-14-1000.html">2026-12-14 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-13-1000.html">2026-12-13 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-12-1000.html">2026-12-12 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-11-1000.html">2026-12-11 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-10-1000.html">2026-12-10 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-09-1000.html">2026-12-09 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-08-1000.html">2026-12-08 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-07-1000.html">2026-12-07 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-06-1000.html">2026-12-06 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-05-1000.html">2026-12-05 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-04-1000.html">2026-12-04 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-03-1000.html">2026-12-03 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-02-1000.html">2026-12-02 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/12/2026-12-01-1000.html">2026-12-01 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-30-1000.html">2026-11-30 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-29-1000.html">2026-11-29 · Daily Morning Brief</a></li><li><a href="../../../digests/2026/11/2026-11-28-0800.html">2026-11-28 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-2300.html">2026-11-27 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-1500.html">2026-11-27 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-27-0800.html">2026-11-27 · Morning Update (08:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-2300.html">2026-11-26 · Night Update (23:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-1500.html">2026-11-26 · Afternoon Update (15:00)</a></li><li><a href="../../../digests/2026/11/2026-11-26-0800.html">2026-11-26 · Morning Update (08:00)</a></li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+<script>
+(function() {
+  const searchInput = document.getElementById('search-input');
+  const pills = document.querySelectorAll('.pill[data-cat]');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    document.querySelectorAll('.category-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const catMatch = (activeCat === 'all' || cat === activeCat);
+      let visibleItems = 0;
+      card.querySelectorAll('.item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const show = catMatch && (!query || text.includes(query));
+        item.style.display = show ? '' : 'none';
+        if (show) visibleItems++;
+      });
+      card.style.display = visibleItems > 0 ? '' : 'none';
+    });
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+})();
+</script>
+
+</body>
+</html>
